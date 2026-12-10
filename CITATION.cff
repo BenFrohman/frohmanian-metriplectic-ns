@@ -30,3 +30,10 @@ abstract: >-
   continuum Navier-Stokes(-Fourier) equations are not recovered or
   formalized. Not a Clay Millennium Problem proof; kernel checks are not
   PDE or physical proofs.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24121040
+    description: 'Zenodo concept DOI (all versions): Metriplectic Completion of the Frohmanian Symplectic Tether: An Assembled Finite-Dimensional Viscous System, the Imported Tether Kernel, and Lean 4 Checks'
+  - type: doi
+    value: 10.5281/zenodo.24122008
+    description: 'Zenodo current version v2 (2026-11-10): Metriplectic Completion of the Frohmanian Symplectic Tether: An Assembled Finite-Dimensional Viscous System, the Imported Tether Kernel, and Lean 4 Checks'
