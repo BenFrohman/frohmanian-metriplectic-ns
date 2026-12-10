@@ -5,6 +5,17 @@
 Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID 0009-0006-7068-3718). Licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff). Zenodo DOI: [10.5281/zenodo.24121040](https://doi.org/10.5281/zenodo.24121040).
 
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47114884759-53ed8e62/](certificates/kernel-certificate-run47114884759-53ed8e62/) holds the unmodified CI artifact from [run 47114884759](https://github.com/BenFrohman/frohmanian-metriplectic-ns/actions/runs/47114884759) on commit `53ed8e62` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (2725 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 84 theorems in 3 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 4 of 4 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43954576160) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `5a0a7da`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **84 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 4 of 4 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/frohmanian-metriplectic-ns/actions/runs/43937963581)).
@@ -179,3 +190,9 @@ A prior vacuity-audit side note on related formalization pitfalls is
 ## Copyright
 
 © 2026 Benjamin Stanley Frohman.
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Vacuity and model-adequacy findings in a Lean formalization of conditional Navier–Stokes regularity: concept DOI (all versions) [10.5281/zenodo.24102968](https://doi.org/10.5281/zenodo.24102968); current version v1.3.1 (2026-11-23) [10.5281/zenodo.24480427](https://doi.org/10.5281/zenodo.24480427).
