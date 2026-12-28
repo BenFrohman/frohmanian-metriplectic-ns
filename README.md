@@ -176,7 +176,7 @@ Those files are not part of the Lake build; see `zenodo/v1.1/README.md` for thei
 
 - [frohmanian-tether-sdiff](https://github.com/BenFrohman/frohmanian-tether-sdiff) (imported)
 - [frohmanian-tether-conditional-regularity](https://github.com/BenFrohman/frohmanian-tether-conditional-regularity)
-- [NS_Millennium_Proof](https://github.com/BenFrohman/NS_Millennium_Proof)
+- [ns-tether-conditional-regularity-lean](https://github.com/BenFrohman/ns-tether-conditional-regularity-lean)
 - [frohmanian-tether-verified](https://github.com/BenFrohman/frohmanian-tether-verified)
 
 A prior vacuity-audit side note on related formalization pitfalls is
